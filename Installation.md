@@ -1,0 +1,20 @@
+1. Go to your blog's root folder and clone Icarus into `themes/icarus`:
+
+  ```bash
+  $ git clone https://github.com/ppoffice/hexo-theme-icarus.git themes/icarus
+  ```
+
+2. Edit your blog's `_config.yml`, change the `theme` field to `icarus` to enable this theme:
+
+  ```yaml
+  theme: icarus
+  ```
+
+3. Rename `_config.yml.example` in the theme folder to `_config.yml`.
+
+4. Don't forget to checkout the latest version once in a while (Optional):
+
+  ```
+  $ cd themes/icarus
+  $ git pull
+  ```
