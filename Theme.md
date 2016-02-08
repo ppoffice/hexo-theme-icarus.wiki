@@ -97,7 +97,7 @@ thumbnail: true
 ```
 
 #### How to add a thumbnail to a post?
-Icarus will automatically choose the first image in your post as its thumbnail. You can also set your own thumbnail image by adding `thumbnail` in your post's [front-matter](https://hexo.io/docs/front-matter.html):
+Icarus will automatically choose the first image in your post as its thumbnail. You can also set your own thumbnail image by adding `banner` or `thumbnail` in your post's [front-matter](https://hexo.io/docs/front-matter.html):
 
 ```diff
 title: Hello World
