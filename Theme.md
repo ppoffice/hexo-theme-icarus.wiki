@@ -1,36 +1,38 @@
 **Theme configurations** consist of two parts: `menu` and `customize`:
 
 ## Menu
-![Menu](https://ooo.0o0.ooo/2016/01/13/56973400e4d94.png)
+![Menu](https://ooo.0o0.ooo/2016/02/08/56b8797670b51.png)
 
 Menus give you direct access to the archive, categories, custom pages, etc. You can create a menu simply by adding menu name and link address to the `menu` configuration section:
 
 ```diff
 menu:
-    Home: /hexo-theme-icarus/
-    About: /hexo-theme-icarus/about/index.html
+    Home: .
+    Archives: archives
 +   GitHub: https://github.com
 ```
 
 > You can use both absolute addresses and relative addresses.
 
-Icarus provide an easy way to add categories to your menu. Just add `Categories:` and category menus with sub-category support will show in the menu.
+If you want enable the `Categories` and `Tags` for your blog, please copy `_source/categories` and `_source/tags` folder to `sources` folder under your site's root folder, and then add menu to your `_config.yml`.
 
 ```diff
 menu:
-    Home: /hexo-theme-icarus/
-+   Categories:
-    About: /hexo-theme-icarus/about/index.html
+    Home: .
+    Archives: archives
++   Categories: categories
++   Tags: tags
 ```
 
 ## Customize
 Customize configurations control the general appearance of your theme.
 
 ### Logo
-You can replace the default logo with custom images. The `width` and `height` options define the size of the logo(in pixels), and `url` is the logo image file address.
+You can replace the default logo with custom images. The `width` and `height` options define the size of the logo(in pixels), and `url` is the logo image file address. You can also hide the logo using `enabled: false`
 
 ```yaml
 logo:
+    enabled: true
     width: 165
     height: 60
     url: images/logo-header.png
@@ -38,14 +40,37 @@ logo:
 
 > Don't add units to `width` and `height`, these options only support pure numbers.
 
-### Theme Color
-This option affects the link color and social links area background color. Hex color values and RGB color values are accepted.
+> Please reserve `width`, `height` and `url` settings even when `enabled` is false.
 
-![Theme Color](https://ooo.0o0.ooo/2016/01/14/5697a18731931.png)
+### Profile
+![Profile](https://ooo.0o0.ooo/2016/02/08/56b87cdd78cae.png)
+
+Profile bar is the place to show a brief personal introduction of yours.
 
 ```yaml
-theme_color: '#d35'
+profile:
+    enabled: true
+    avatar: css/images/avatar.png
+    gravatar: 
+    author: PPOffice
+    author_title: Web Developer & Designer
+    location: Harbin, China
+    follow: https://github.com/ppoffice/
 ```
+
+**enabled**: whether to show profile bar, options: true, false
+
+**avatar**: path to your avatar image
+
+**gavatar**: enter your Gravatar email address to enable Gavatar, this will override your avatar configuration
+
+**author**: blogger name
+
+**author_title**: a custom title
+
+**location**: a custom location
+
+**follow**: path to your homepage or something like that
 
 ### Highlight
 ![Highlight](https://ooo.0o0.ooo/2016/01/14/56973bf1680d1.png)
@@ -89,9 +114,9 @@ favicon: favicon.png
 ```
 
 ### Social Links
-![Social Links](https://ooo.0o0.ooo/2016/01/14/5697409c65849.png)
+![Social Links](https://ooo.0o0.ooo/2016/02/08/56b87c6be279f.png)
 
-Show social links in the top of your sidebar. Add link name and link address in the `social_links` configuration and an [FontAwesome](http://fontawesome.io/) icon will be picked for you. Available social link options are listed [here](http://fontawesome.io/icons/#brand).
+Show social links at the bottom of your profile bar. Add link name and link address in the `social_links` configuration and an [FontAwesome](http://fontawesome.io/) icon will be picked for you. Available social link options are listed [here](http://fontawesome.io/icons/#brand).
 
 ```diff
 social_links:
@@ -100,4 +125,3 @@ social_links:
 ```
 
 > Social links with empty link addresses will be omitted, so make sure you don't leave the addresses empty.
-
