@@ -1,4 +1,4 @@
-## Attention: This wiki is under construction.
+The blog theme you may fall in love with, coming to Hexo.
 
 * [Installation](https://github.com/ppoffice/hexo-theme-icarus/wiki/Installation)
 * [Configuration](https://github.com/ppoffice/hexo-theme-icarus/wiki/Configuration)
