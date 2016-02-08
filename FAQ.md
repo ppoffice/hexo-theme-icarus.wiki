@@ -11,7 +11,7 @@ You can find available translation under `icarus/languages` folder.
 ### How to add excerpt for a post?
 Add `<!-- more -->` tag in your post. Post content before this tag will be marked as excerpt.
 
-### Why my changes aren't deployed to the Github Pages?
+### Why aren't my changes deployed to the Github Pages?
 Please run these commands before `hexo deploy`:
 
 ```bash
