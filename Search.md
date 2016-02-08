@@ -1,7 +1,7 @@
 Icarus uses Google as default search engine, you can change it to the following engines.
 
 ### Swiftype
-> ![Swiftype](https://ooo.0o0.ooo/2016/02/08/56b883cdd2e17.png)
+![Swiftype](https://ooo.0o0.ooo/2016/02/08/56b883cdd2e17.png)
 
 You need to hvae a [Swiftype](https://swiftype.com/) account before using it in Icarus.
 
