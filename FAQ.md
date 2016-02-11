@@ -19,11 +19,16 @@ $ hexo clean
 $ rm -r .deploy_git
 ```
 
-### How to add secondary menus?
-You should look into posts' [front-matter](https://hexo.io/docs/front-matter.html). Here is an example:
-```markdown
-categories:
-- Sports
-- Baseball
+### How to add meta tags for a specified post/page?
+
+You can add meta tags for each post/page through front-matter:
+
+```diff
+title: test post
+date: 2015-01-26 21:55:37
+tags:
+comments: false
++ meta:
++ - name="robots";content="noindex, follow"
++ - name="another-meta";value="hello world";enabled=false
 ```
-This will render into Sports > Baseball.
