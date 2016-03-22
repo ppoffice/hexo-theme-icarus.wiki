@@ -15,7 +15,7 @@ Show the latest 5 posts in your sidebar. Thumbnails can be disabled in the [Them
 ### Category
 Show categories in the sidebar.
 
-### Achive
+### Archive
 Show months of posts in the sidebar.
 
 ### Tag
