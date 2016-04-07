@@ -1,4 +1,11 @@
-Icarus uses Google as default search engine, you can change it to the following engines.
+### Insight Search
+![Insight Search](https://ooo.0o0.ooo/2016/04/07/57068467ad5ea.png)
+
+You need to install `hexo-generator-json-content` before using Insight Search.
+
+```yml
+insight: true
+```
 
 ### Swiftype
 ![Swiftype](https://ooo.0o0.ooo/2016/02/08/56b883cdd2e17.png)
