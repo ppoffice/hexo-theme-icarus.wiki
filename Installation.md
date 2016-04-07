@@ -18,3 +18,5 @@
   $ cd themes/icarus
   $ git pull
   ```
+
+5. (Optional) To enable Insight Search as your default search engine, you should also install `hexo-generator-json-content` from npm. [Insight Search](https://github.com/ppoffice/hexo-theme-icarus/wiki/Search#insight-search)
