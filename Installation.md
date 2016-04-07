@@ -21,6 +21,6 @@
 
 5. (Optional) To enable [Insight Search](https://github.com/ppoffice/hexo-theme-icarus/wiki/Search#insight-search) as your default search engine, you should also install `hexo-generator-json-content` from npm.
 
-```
-$ npm install -S hexo-generator-json-content
-```
+  ```
+  $ npm install -S hexo-generator-json-content
+  ```
