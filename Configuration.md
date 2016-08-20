@@ -34,6 +34,7 @@ customize:
         facebook: /
         dribbble: /
         rss: /
+    social_link_tooltip: true # enable the social link tooltip, options: true, false
 
 # Widgets
 widgets:
@@ -52,7 +53,7 @@ search:
 
 # Comment
 comment:
-    disqus: # enter disqus shortname here
+    disqus: hexo-theme-icarus # enter disqus shortname here
     duoshuo: # enter duoshuo shortname here
     youyan: # enter youyan uid here
 
@@ -61,7 +62,7 @@ share: default # options: jiathis, bdshare, addtoany, default
 
 # Plugins
 plugins:
-    fancybox: true # options: true, false
+    lightgallery: true # options: true, false
     google_analytics: # enter the tracking ID for your Google Analytics
     google_site_verification: # enter Google site verification code
     baidu_analytics: # enter Baidu Analytics hash key
