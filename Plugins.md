@@ -1,4 +1,4 @@
-### LightGallery
+### lightgallery
 [lightgallery.js](https://sachinchoolur.github.io/lightgallery.js/) is a full featured javascript lightbox gallery with no dependencies. Set `true` to the configuration will enable LightGallery.
 
 ```yaml
