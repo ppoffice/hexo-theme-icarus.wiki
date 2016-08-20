@@ -1,8 +1,8 @@
-### Fancybox
-[Fancybox](http://fancybox.net/) is a jQuery plugin for multi-media displaying in a Mac-style "lightbox". Set `true` to the configuration will enable Fancybox.
+### LightGallery
+[lightgallery.js](https://sachinchoolur.github.io/lightgallery.js/) is a full featured javascript lightbox gallery with no dependencies. Set `true` to the configuration will enable LightGallery.
 
 ```yaml
-fancybox: true
+lightgallery: true
 ```
 
 ### ScrollLoading
