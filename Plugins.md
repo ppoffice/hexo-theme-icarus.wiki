@@ -1,8 +1,19 @@
 ### lightgallery
 [lightgallery.js](https://sachinchoolur.github.io/lightgallery.js/) is a full featured javascript lightbox gallery with no dependencies. Set `true` to the configuration will enable LightGallery.
 
+![lightgallery.js](https://ooo.0o0.ooo/2016/10/20/5808cf395dfdc.png)
+
 ```yaml
 lightgallery: true
+```
+
+### Justified Gallery
+[Justified Gallery](https://sachinchoolur.github.io/lightgallery.js/) is a JQuery plugin that allows you to create an high quality justified gallery of images. Set `true` to the configuration will enable Justified Gallery.
+
+![Justified Gallery](https://ooo.0o0.ooo/2016/10/20/5808cf3903056.png)
+
+```yaml
+justifiedgallery: true
 ```
 
 ### Google Analytics
