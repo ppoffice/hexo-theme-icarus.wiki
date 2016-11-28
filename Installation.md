@@ -4,6 +4,12 @@
   $ git clone https://github.com/ppoffice/hexo-theme-icarus.git themes/icarus
   ```
 
+ or fork this repository and install it as git submodule
+
+ ```bash
+ $ git submodule add https://github.com/<your-username>/hexo-theme-icarus.git themes/icarus
+ ```
+
 2. Edit your blog's `_config.yml`, change the `theme` field to `icarus` to enable this theme:
 
   ```yaml
