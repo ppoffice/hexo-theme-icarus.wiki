@@ -35,4 +35,4 @@ comments: false
 
 ### Does this theme support RTL(Right-to-Left) language?
 
-Partially yes. Please refer to [Issues#234](https://github.com/ppoffice/hexo-theme-icarus/issues/235)
+Partially yes. Please refer to [Issues#234](https://github.com/ppoffice/hexo-theme-icarus/issues/234)
