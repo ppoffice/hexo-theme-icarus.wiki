@@ -32,3 +32,7 @@ comments: false
 + - name="robots";content="noindex, follow"
 + - name="another-meta";value="hello world";enabled=false
 ```
+
+### Does this theme support RTL(Right-to-Left) language?
+
+Partially yes. Please refer to #234
