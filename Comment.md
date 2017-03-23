@@ -29,7 +29,7 @@ duoshuo: icarus
 
 > YouYan comment box cannot be displayed under the local environment. Please deploy your site and see if the configuration takes effect.
 
-You need to hvae a [YouYan](http://www.uyan.cc/) account before using it in Icarus.
+You need to have a [YouYan](http://www.uyan.cc/) account before using it in Icarus.
 
 Then you should enter your site's YouYan user ID in the configuration. The YouYan user ID can be found at your YouYan admin page:
 
