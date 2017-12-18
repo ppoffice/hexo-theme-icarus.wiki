@@ -8,7 +8,7 @@ lightgallery: true
 ```
 
 ### Justified Gallery
-[Justified Gallery](https://sachinchoolur.github.io/lightgallery.js/) is a JQuery plugin that allows you to create an high quality justified gallery of images. Set `true` to the configuration and wrap your images with `<div class="justified-gallery"></div>` will enable Justified Gallery.
+[Justified Gallery](https://miromannino.github.io/Justified-Gallery/) is a JQuery plugin that allows you to create an high quality justified gallery of images. Set `true` to the configuration and wrap your images with `<div class="justified-gallery"></div>` will enable Justified Gallery.
 
 ![Justified Gallery](https://ooo.0o0.ooo/2016/10/20/5808cf3903056.png)
 
