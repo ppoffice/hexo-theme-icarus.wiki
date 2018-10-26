@@ -1,3 +1,5 @@
+## This wiki is for Icarus v1 and is deprecated. Please refer to the documentation site for latest update.
+
 The blog theme you may fall in love with, coming to Hexo.
 
 * [Installation](https://github.com/ppoffice/hexo-theme-icarus/wiki/Installation)
